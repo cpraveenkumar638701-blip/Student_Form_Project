@@ -1,0 +1,206 @@
+
+
+
+.StudentList {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px 20px;
+  background-color: #f1f5f9;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #334155;
+}
+
+
+
+.StudentList h1 {
+  text-align: center;
+  font-size: 30px;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+
+
+.add-student-btn {
+  display: inline-block;
+  padding: 12px 18px;
+  margin-bottom: 20px;
+  background-color: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.add-student-btn:hover {
+  background-color: #1d4ed8;
+}
+.clear-btn {
+  padding: 12px 18px;
+  margin-left: 10px;
+  margin-bottom: 20px;
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.clear-btn:hover {
+  background-color: #b91c1c;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+
+.table-container table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+}
+
+
+.table-container thead {
+  background-color: #2563eb;
+  color: white;
+}
+
+.table-container th {
+  padding: 14px 12px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.table-container td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #334155;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table-container tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.table-container tbody tr:hover {
+  background-color: #eff6ff;
+}
+.no-data {
+  text-align: center !important;
+  padding: 25px !important;
+  color: #64748b !important;
+  font-size: 16px !important;
+}
+
+
+
+.delete-btn {
+  padding: 8px 12px;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}
+@media (max-width: 900px) {
+  .StudentList {
+    padding: 25px 15px;
+  }
+
+  .StudentList h1 {
+    font-size: 26px;
+  }
+
+  .table-container th,
+  .table-container td {
+    padding: 11px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .StudentList {
+    padding: 15px 10px;
+  }
+
+  .StudentList h1 {
+    font-size: 23px;
+    margin-bottom: 20px;
+  }
+
+  .add-student-btn {
+    width: 100%;
+    text-align: center;
+    display: block;
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+
+  .clear-btn {
+    width: 100%;
+    margin-left: 0;
+    display: block;
+    margin-bottom: 15px;
+  }
+
+  .table-container {
+    border-radius: 7px;
+  }
+
+  .table-container table {
+    min-width: 950px;
+  }
+
+  .table-container th,
+  .table-container td {
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+
+  .delete-btn {
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+
+  .no-data {
+    font-size: 14px !important;
+    padding: 20px !important;
+  }
+}
+@media (max-width: 380px) {
+  .StudentList {
+    padding: 12px 7px;
+  }
+
+  .StudentList h1 {
+    font-size: 21px;
+  }
+
+  .add-student-btn,
+  .clear-btn {
+    font-size: 14px;
+  }
+}

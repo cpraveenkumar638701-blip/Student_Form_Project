@@ -1,0 +1,119 @@
+
+/* ==============================
+   NAVBAR
+============================== */
+
+#Navbar {
+  width: 100%;
+  min-height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 40px;
+  background-color: #ba94e6;
+  color: #ffffff;
+}
+
+/* NAVBAR TITLE */
+
+#Navbar h2 {
+  color: rgb(241, 239, 239);
+  margin: 0;
+  font-size: 24px;
+  white-space: nowrap;
+}
+
+/* NAVBAR LINKS */
+
+#Link {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+#Link a {
+  color: #edefef;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px 5px;
+  transition: color 0.2s ease;
+}
+
+#Link a:hover {
+  color: #ffffff;
+}
+
+/* ==============================
+   TABLET VIEW
+============================== */
+
+@media (max-width: 900px) {
+  #Navbar {
+    padding: 12px 20px;
+    gap: 15px;
+  }
+
+  #Navbar h2 {
+    font-size: 21px;
+  }
+
+  #Link {
+    gap: 12px;
+  }
+
+  #Link a {
+    font-size: 15px;
+  }
+}
+
+/* ==============================
+   MOBILE VIEW
+============================== */
+
+@media (max-width: 600px) {
+  #Navbar {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 10px;
+    gap: 12px;
+  }
+
+  #Navbar h2 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  #Link {
+    width: 100%;
+    justify-content: center;
+    gap: 8px 15px;
+  }
+
+  #Link a {
+    font-size: 14px;
+    padding: 7px 4px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  #Navbar h2 {
+    font-size: 19px;
+  }
+
+  #Link {
+    gap: 8px 10px;
+  }
+
+  #Link a {
+    font-size: 13px;
+  }
+}
+
+
